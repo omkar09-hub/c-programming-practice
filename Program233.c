@@ -1,0 +1,14 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+int main()
+{
+    char Arr [100];
+    printf("Enter string :\n");
+    scanf("%s",Arr);
+
+    printf("Enter string is : %s\n",Arr);
+    
+    return EXIT_SUCCESS;
+    
+}
